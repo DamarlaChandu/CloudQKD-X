@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-1/
+*.db
+.env
+
+# Node
+node_modules/
+package-lock.json
+
+# Build output
+static/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

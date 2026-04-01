@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: cloudqkd-x
+    env: python
+    buildCommand: |
+      pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port 10000 --workers 4
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: FRONTEND_URL
+        value: "https://your-app.vercel.app"

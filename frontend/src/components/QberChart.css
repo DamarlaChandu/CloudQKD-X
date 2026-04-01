@@ -1,0 +1,100 @@
+/* ─── Chart Panel ─── */
+.chart-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  backdrop-filter: blur(12px);
+}
+
+.chart-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.chart-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.chart-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.chart-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ─── Legend Explainer ─── */
+.chart-legend-explainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.explainer-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+.explainer-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.explainer-dot.safe { background: var(--accent-cyan); box-shadow: 0 0 6px var(--accent-cyan); }
+.explainer-dot.warn { background: var(--accent-amber); box-shadow: 0 0 6px var(--accent-amber); }
+.explainer-dot.danger { background: var(--accent-red); box-shadow: 0 0 6px var(--accent-red); }
+
+.chart-badge {
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  padding: 4px 10px;
+  border-radius: 100px;
+  background: rgba(0, 229, 255, 0.08);
+  color: var(--accent-cyan);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+}
+
+.chart-container {
+  position: relative;
+  height: 280px;
+}
+
+/* Empty state */
+.chart-empty .chart-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 48px 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
